@@ -75,17 +75,21 @@
   
   /* The AD's Technical Cut: Slices 10px off the top right */
   clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+  box-shadow: inset 0px -3px 4px rgba(0, 0, 0, 0.15);
   transition: all 0.2s ease-in-out;
 }
 
 .tab-btn:hover {
-  background-color: #f0f0f0;
+  color: #fff;
+  background-color: var(--bw-primary);
 }
 
 .tab-btn.active {
+  color: var(--bw-primary);
   background-color: #fff;
   border-bottom: none;
   font-weight: bold;
+  box-shadow: inset 0px 0px 0px rgba(255, 255, 255, 0.0);
 }
 
 /* Strict Utility Class for UI Isolation */
