@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function() {
     
     const navHTML = `
         <div class="nav-wrapper">
-            <a href="/index.html" class="nav-logo-block">
+            <a href="https:// 3291design.com/index.html" class="nav-logo-block">
                 <span class="nav-smooch-3291">3291</span><span class="nav-orbitron-design">design</span>
             </a>
             
