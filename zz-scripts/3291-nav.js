@@ -18,8 +18,8 @@ document.addEventListener("DOMContentLoaded", function() {
             </button>
 
             <div class="nav-links">
-                <a href="/bikewales/" class="nav-item" data-route="bikewales">Bike Wales</a>
-                <a href="/oakdalewarmemorial/" class="nav-item" data-route="oakdalewarmemorial">War Memorial</a>
+                <a href="https://bikewales.3291design.com/" class="nav-item" data-route="bikewales">Bike Wales</a>
+                <a href="https://oakdalewarmemorial.3291design.com/" target="_blank" class="nav-item" data-route="oakdalewarmemorial">War Memorial</a>
                 <a href="/ourfamilytree/" class="nav-item" data-route="ourfamilytree">Family Tree</a>
                 <a href="/thestudio/" class="nav-item" data-route="thestudio">Studio</a>
                 <a href="/photolab/" class="nav-item" data-route="photolab">PhotoLab</a>
