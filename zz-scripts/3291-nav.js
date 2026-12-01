@@ -20,10 +20,10 @@ document.addEventListener("DOMContentLoaded", function() {
             <div class="nav-links">
                 <a href="https://bikewales.3291design.com/" class="nav-item" data-route="bikewales">Bike Wales</a>
                 <a href="https://oakdalewarmemorial.3291design.com/" target="_blank" class="nav-item" data-route="oakdalewarmemorial">War Memorial</a>
-                <a href="/ourfamilytree/" class="nav-item" data-route="ourfamilytree">Family Tree</a>
-                <a href="/thestudio/" class="nav-item" data-route="thestudio">Studio</a>
-                <a href="/photolab/" class="nav-item" data-route="photolab">PhotoLab</a>
-                <a href="/techlab/" class="nav-item" data-route="techlab">TechLab</a>
+                <a href="https://3291design.com/ourfamilytree/" class="nav-item" data-route="ourfamilytree">Family Tree</a>
+                <a href="https://3291design.com/thestudio/" class="nav-item" data-route="thestudio">Studio</a>
+                <a href="https://3291design.com/photolab/" class="nav-item" data-route="photolab">PhotoLab</a>
+                <a href="https://3291design.com/techlab/" class="nav-item" data-route="techlab">TechLab</a>
             </div>
         </div>
         <div class="nav-accent-line"></div>
