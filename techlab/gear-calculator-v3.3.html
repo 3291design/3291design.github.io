@@ -21,16 +21,20 @@
     <title>Bike Wales - Gear Ratio Calculator 3.3</title>
     
     <!-- 1. GLOBAL FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500&family=Josefin+Sans:wght@300&display=block">
 
     <!-- 2. GLOBAL TEXT & TYPOGRAPHY -->
     <link rel="stylesheet" href="../zz-css/bikewales-text.css">
     
     <!-- 3. GLOBAL NAVIGATION BAR STYLES (Diamond Snippet) -->
-    <link rel="stylesheet" href="../zz-css/bikewales-nav.css">
+    <link rel="stylesheet" href="../zz-css/3291-nav.css">
+    <link rel="stylesheet" href="../zz-css/3291-page.css">
     
     <!-- 4. TOOL-SPECIFIC COMPONENT STYLESHEET -->
     <link rel="stylesheet" href="../zz-css/bcalc-v3-3.css">
+    <link rel="stylesheet" href="../zz-css/3291-core.css">
+    
 
     <style>
         /* Basic reset for standalone pages */
@@ -52,7 +56,7 @@
          ======================================================================= -->
     <nav>
         <div id="bikewales-nav-v6" style="margin-top: 10px;"></div> 
-        <script src="../zz-scripts/bikewales-nav.js" defer="defer"></script>
+        <script src="../zz-scripts/3291-nav.js" defer="defer"></script>
     </nav>
 
     <!-- =======================================================================
@@ -340,16 +344,20 @@
     </main>
 
     <!-- =======================================================================
-         5. FOOTER
-         ======================================================================= -->
-    <footer>
-        <div class="copyright" style="width: 100%; text-align: center; padding: 20px 0; font-family: Tahoma, sans-serif;">© Copyright 2012 - 2026 Bike Wales | <a href="https://3291design.com/"><span style="font-family: arial, san-serif; font-weight: 800;">3291</span><span style="font-family: verdana, san-serif; font-weight: 400;">design&#8482</span></a> | All Rights Reserved.</div>
-    </footer>
-
-    <!-- =======================================================================
-         6. JAVASCRIPT LOGIC ENGINE
-         ======================================================================= -->
+        5. JAVASCRIPT LOGIC ENGINE
+        ======================================================================= -->
     <script src="../zz-scripts/bcalc-logic-v3.3.js"></script>
 
+    <!-- ==========================================
+         6. GLOBAL SYSTEM FOOTER
+         ========================================== -->
+    
+    <footer>
+        <!-- Footer Injection Target -->
+        <div id="footer-placeholder"></div>
+    </footer>
+
+    <!-- Path stepped up to target the scripts folder -->
+    <script src="../zz-scripts/3291-nav.js"></script>
 </body>
 </html>
