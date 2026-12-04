@@ -144,7 +144,7 @@
 }
 
 /* --- Mobile Viewport Engineering Layout --- */
-@media (max-width: 900px) {
+@media (max-width: 840px) {
     .menu-toggle {
         display: flex; /* Appears only when needed */
     }
