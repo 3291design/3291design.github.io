@@ -1,4 +1,6 @@
-/* Version: 6.0.3 | Date: 2026-05-10 | Project: 2026 Factory Restoration */
+/* Version: 6.1 | Date: 05-12-2026 | Project: 2026 Factory Restoration */
+
+/*----------------- UNIVERSAL BIKEWALES NAVBAR MASTER ---------------- */
 
 (function() {
     const buildNav = () => {
@@ -159,24 +161,24 @@
     <td style="width: 12%;" class="dropdown ${isWorkshop ? 'nav-active' : 'nav-inactive'}">
         <a href="#" class="dropbtn">Workshop</a>
         <div class="dropdown-content" style="min-width: 230px;">
-            <div class="dropbtn2"><a href="#">&#9658;&nbsp;Desktop:</a>
-                <div class="dropdown-content2" style="min-width: 210px;">
+            <div class="dropbtn2"><a href="#">&#9668;&nbsp;Desktop:</a>
+                <div class="dropdown-content3" style="min-width: 210px;">
                     <a href="https://bikewalesgear-home.blogspot.com/2026/04/online-project-list.html">Online Project List</a>
                     <a href="https://bikewalesgear-home.blogspot.com/2026/04/ride-reports.html">Outstanding: Ride Reports</a>
                     <a href="https://bikewalesgear-home.blogspot.com/2026/04/routes-to-ride.html">Future: Routes to Ride</a>
                     <a href="https://bikewalesgear-home.blogspot.com/2026/04/future-places-to-visit.html">Future: Places to Visit</a>
                 </div>
             </div>
-            <div class="dropbtn2"><a href="#">&#9658;&nbsp;Workbench:</a>
-                <div class="dropdown-content2" style="min-width: 210px;">
+            <div class="dropbtn2"><a href="#">&#9668;&nbsp;Workbench:</a>
+                <div class="dropdown-content3" style="min-width: 210px;">
                     <a href="https://bikewalesgear-home.blogspot.com/2026/04/mechanical-project-list.html">Mechanical Project List</a>
                     <a href="https://bikewalesgear-home.blogspot.com/p/gear-calculator-1983.html">Gear Ratio Calculator</a>
                     <a href="https://bikewalesgear-home.blogspot.com/2022/05/parts-accessories.html">Parts &amp; Accessories</a>
                     <a href="https://bikewalesgear-home.blogspot.com/2022/05/service-maintenance-records.html">Service Records</a>
                 </div>
             </div>
-            <div class="dropbtn2"><a href="#">&#9658;&nbsp;Goals &amp; Achievements:</a>
-                <div class="dropdown-content2" style="min-width: 210px;">
+            <div class="dropbtn2"><a href="#">&#9668;&nbsp;Goals &amp; Achievements:</a>
+                <div class="dropdown-content3" style="min-width: 210px;">
                     <a href="https://bikewalesrides-home.blogspot.com/p/2026-goals_23.html"><b>⤷ 2026</b> Goals</a>
                     <a href="https://bikewalesrides-home.blogspot.com/p/2025-achievements.html"><b>2025</b> Achievements</a>
                     <a href="https://bikewalesrides-home.blogspot.com/p/2025-goals.html"><b>⤷ 2025</b> Goals</a>
@@ -186,8 +188,8 @@
                     <a href="https://bikewalesrides-home.blogspot.com/p/2022-achievements.html"><b>2022</b> Achievements</a>
                  </div>
             </div>
-            <div class="dropbtn2"><a href="#">&#9658;&nbsp;Bikes:</a>
-                <div class="dropdown-content2" style="min-width: 210px;">
+            <div class="dropbtn2"><a href="#">&#9668;&nbsp;Bikes:</a>
+                <div class="dropdown-content3" style="min-width: 210px;">
                     <a href="https://bikewalesgear-home.blogspot.com/2022/01/2011-dawes-ultra-galaxy.html">2011 Dawes Galaxy</a>
                     <a href="https://bikewalesgear-home.blogspot.com/2022/01/1979-trek-412.html">1979 TREK 412</a>
                     <a href="https://bikewalesgear-home.blogspot.com/2023/01/1995-raleigh-alaska.html">1995 Raleigh Custom</a>

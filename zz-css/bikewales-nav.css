@@ -1,4 +1,6 @@
-/*--------------------------- UNIVERSAL NAVBAR MASTER ------------------------ */
+/* Version: 6.1 | Date: 05-12-2026 | Project: 2026 Factory Restoration */
+
+/*----------------- UNIVERSAL BIKEWALES NAVBAR MASTER ---------------- */
 
 /* 1. Main Container & Table Structure */
 .navbar2 {
@@ -84,21 +86,36 @@
 
 .dropbtn2 a { font-weight: bold; }
 .dropbtn2 span { font-size: 10px; vertical-align: middle; }
-.dropbtn2:hover .dropdown-content2 {
+
+/* Trigger both right-opening (2) and left-opening (3) submenus */
+.dropbtn2:hover .dropdown-content2,
+.dropbtn2:hover .dropdown-content3 {
   display: block;
 }
-.dropdown-content2 {
+
+.dropdown-content2,
+.dropdown-content3 {
   display: none;
   position: absolute;
   background-color: #000;
   min-width: 190px;
   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
   z-index: 1000;
-  left: 100% !important; /* Pops out to the right */
   top: 0 !important;
 }
 
-.dropdown-content2 a:hover, .dropbtn2:hover {
+.dropdown-content2 {
+  left: 100% !important; /* Pops out to the right */
+}
+
+.dropdown-content3 {
+  right: 100% !important; /* Pops out to the left */
+  left: auto !important;
+}
+
+.dropdown-content2 a:hover,
+.dropdown-content3 a:hover,
+.dropbtn2:hover {
   background-color: #9c8461;
 }
 
